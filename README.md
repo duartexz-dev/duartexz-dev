@@ -24,8 +24,17 @@ I share my content and programming journey on my YouTube channel [duarteeo-dev](
 
 [![Discord Server Card](https://cardzera.audibert.dev/api/1112920281367973900?t=1)](https://discord.gg/programador)
 
-#### GitHub Stats:
-![Segmentation fault (core dumped)](https://streak-stats.demolab.com?user=duartexz-dev&theme=dark)
+#### GitHub Stats
+
+<p align="center">
+  <a href="https://github.com/rowkavdev/GitHub-profile-stats">
+    <img src="https://ghstats.dev/api/card?username=duartexz-dev&theme=midnight&hide=issues,week,trend,avg,active_day,grade" alt="GitHub Statistics" />
+  </a>
+  <br />
+  <a href="https://github.com/rowkavdev/GitHub-profile-stats">
+    <img src="https://ghstats.dev/api/langs?username=duartexz-dev&theme=midnight&layout=compact" alt="Top Languages" />
+  </a>
+</p>
 
 #### Socials
 
