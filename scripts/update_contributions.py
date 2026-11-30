@@ -23,7 +23,7 @@ GAP = 3
 STEP = CELL + GAP
 GRID_X = 42
 GRID_Y = 108
-PALETTE = ["#181818", "#3B3B3B", "#666666", "#999999", "#CECECE", "#FFFFFF"]
+PALETTE = ["#161b22", "#0e4429", "#006d32", "#26a641", "#39d353", "#7ee787"]
 
 
 def count_from_text(value: str) -> int | None:
