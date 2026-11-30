@@ -269,7 +269,7 @@ def render_svg(data: dict) -> str:
     }}
     .title {{
       fill: #FFFFFF;
-      font: 36px Georgia, "Times New Roman", serif;
+      font: 36px "Instrument Serif", Georgia, "Times New Roman", serif;
     }}
     .muted {{
       fill: #A0A0A0;
@@ -281,7 +281,7 @@ def render_svg(data: dict) -> str:
     }}
     .metric-value {{
       fill: #FFFFFF;
-      font: 22px Georgia, "Times New Roman", serif;
+      font: 22px "Instrument Serif", Georgia, "Times New Roman", serif;
     }}
     @media (prefers-reduced-motion: reduce) {{
       .cell {{ animation: none !important; opacity: 1 !important; }}
