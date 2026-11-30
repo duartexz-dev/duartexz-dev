@@ -4,6 +4,10 @@ Hello, my name is Arthur Duarte, I'm a Brazilian programming student and designe
 
 I'm currently focused on improving my programming skills, learning Java, and exploring different technologies. I believe the best way to learn is by building things, making mistakes, and constantly improving.
 
+<p align="center">
+  <img src="./assets/contributions.svg" width="100%" alt="Arthur's GitHub contribution history, displayed in white on a black background" />
+</p>
+
 I share my content and programming journey on my YouTube channel [duarteeo-dev](https://www.youtube.com/@duarteeo-dev).
 
 
