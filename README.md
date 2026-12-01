@@ -31,7 +31,7 @@ I share my content and programming journey on my YouTube channel [duarteeo-dev](
 </p>
 
 <p align="center">
-  <img src="./assets/monthly-commits.svg" width="100%" alt="Monthly public commit totals for 2026, with the busiest month highlighted" />
+  <img src="./assets/monthly-commits.svg" width="100%" alt="Monthly public commit totals, with the busiest month highlighted" />
 </p>
 
 #### Socials
