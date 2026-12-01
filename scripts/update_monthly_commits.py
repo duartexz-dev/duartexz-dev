@@ -6,7 +6,6 @@ from __future__ import annotations
 import calendar
 import datetime as dt
 import json
-import os
 import time
 from pathlib import Path
 from urllib.parse import urlencode
@@ -33,7 +32,6 @@ def fetch_monthly_commits(year: int, today: dt.date) -> list[dict]:
     GitHub's commit search returns public repository results. The
     committer-date qualifier assigns each commit to its commit month.
     """
-    token = os.environ.get("GITHUB_TOKEN") or os.environ.get("GH_TOKEN")
     months: list[dict] = []
 
     for month_number, label in enumerate(MONTHS, start=1):
@@ -59,11 +57,6 @@ def fetch_monthly_commits(year: int, today: dt.date) -> list[dict]:
                     "Accept": "application/vnd.github+json",
                     "X-GitHub-Api-Version": "2022-11-28",
                     "User-Agent": "duartexz-profile-monthly-commits/1.0",
-                    **(
-                        {"Authorization": f"Bearer {token}"}
-                        if token
-                        else {}
-                    ),
                 },
             )
 
@@ -87,8 +80,9 @@ def fetch_monthly_commits(year: int, today: dt.date) -> list[dict]:
                     "split this month into smaller date ranges before publishing."
                 )
 
-            # Unauthenticated GitHub search is limited to 10 requests per minute.
-            if not token and month_number < 12:
+            # Public unauthenticated commit search is limited to 10 requests per minute.
+            # Pause between searched months to stay below that limit.
+            if month_number < today.month:
                 time.sleep(6.5)
 
         months.append({
