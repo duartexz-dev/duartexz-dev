@@ -209,6 +209,10 @@ def render_svg(data: dict) -> str:
       font: 11px "SFMono-Regular", Consolas, monospace;
       letter-spacing: .7px;
     }}
+    .axis {{
+      fill: #777777;
+      font: 9px "SFMono-Regular", Consolas, monospace;
+    }}
     .value {{
       fill: #D7D7D7;
       font: 10px "SFMono-Regular", Consolas, monospace;
