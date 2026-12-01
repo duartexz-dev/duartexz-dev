@@ -24,8 +24,6 @@ jobs:
           python-version: "3.12"
 
       - name: Fetch profile activity and render SVGs
-        env:
-          GITHUB_TOKEN: ${{ github.token }}
         run: |
           python scripts/update_contributions.py
           python scripts/update_monthly_commits.py
