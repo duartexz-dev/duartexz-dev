@@ -30,6 +30,10 @@ I share my content and programming journey on my YouTube channel [duarteeo-dev](
   <img src="./assets/contributions.svg" width="100%" alt="Arthur's GitHub contribution history, displayed in white on a black background" />
 </p>
 
+<p align="center">
+  <img src="./assets/monthly-commits.svg" width="100%" alt="Monthly public commit totals for 2026, with the busiest month highlighted" />
+</p>
+
 #### Socials
 
 [![GITHUB](https://img.shields.io/badge/duartexz--dev-000000?style=flat&logo=github&logoColor=white)](https://github.com/duartexz-dev)
