@@ -1,0 +1,73 @@
+{
+  "username": "duartexz-dev",
+  "year": 2026,
+  "generated_at": "2026-11-30T22:20:00-03:00",
+  "metric": "public_commits",
+  "source": "GitHub commit search, filtered by author and committer date",
+  "months": [
+    {
+      "month": 1,
+      "label": "Jan",
+      "commits": 0
+    },
+    {
+      "month": 2,
+      "label": "Feb",
+      "commits": 15
+    },
+    {
+      "month": 3,
+      "label": "Mar",
+      "commits": 17
+    },
+    {
+      "month": 4,
+      "label": "Apr",
+      "commits": 0
+    },
+    {
+      "month": 5,
+      "label": "May",
+      "commits": 36
+    },
+    {
+      "month": 6,
+      "label": "Jun",
+      "commits": 10
+    },
+    {
+      "month": 7,
+      "label": "Jul",
+      "commits": 11
+    },
+    {
+      "month": 8,
+      "label": "Aug",
+      "commits": 20
+    },
+    {
+      "month": 9,
+      "label": "Sep",
+      "commits": 27
+    },
+    {
+      "month": 10,
+      "label": "Oct",
+      "commits": 58
+    },
+    {
+      "month": 11,
+      "label": "Nov",
+      "commits": 145
+    },
+    {
+      "month": 12,
+      "label": "Dec",
+      "commits": 0
+    }
+  ],
+  "peak_months": [
+    "Nov"
+  ],
+  "peak_commits": 145
+}
