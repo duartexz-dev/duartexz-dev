@@ -1,23 +1,19 @@
 {
   "username": "duartexz-dev",
-  "generated_at": "2026-12-05T15:35:51Z",
+  "generated_at": "2026-12-06T15:37:57Z",
   "range": {
-    "start": "2025-11-30",
-    "end": "2026-12-05"
+    "start": "2025-12-07",
+    "end": "2026-12-06"
   },
-  "total_contributions": 418,
-  "active_days": 86,
-  "current_streak": 8,
+  "total_contributions": 430,
+  "active_days": 87,
+  "current_streak": 9,
   "longest_streak": 17,
   "best_day": {
     "date": "2026-11-30",
     "count": 33
   },
   "monthly": [
-    {
-      "month": "2025-11",
-      "total": 0
-    },
     {
       "month": "2025-12",
       "total": 0
@@ -68,38 +64,10 @@
     },
     {
       "month": "2026-12",
-      "total": 22
+      "total": 34
     }
   ],
   "days": [
-    {
-      "date": "2025-11-30",
-      "count": 0
-    },
-    {
-      "date": "2025-12-01",
-      "count": 0
-    },
-    {
-      "date": "2025-12-02",
-      "count": 0
-    },
-    {
-      "date": "2025-12-03",
-      "count": 0
-    },
-    {
-      "date": "2025-12-04",
-      "count": 0
-    },
-    {
-      "date": "2025-12-05",
-      "count": 0
-    },
-    {
-      "date": "2025-12-06",
-      "count": 0
-    },
     {
       "date": "2025-12-07",
       "count": 0
@@ -1546,7 +1514,7 @@
     },
     {
       "date": "2026-12-03",
-      "count": 5
+      "count": 2
     },
     {
       "date": "2026-12-04",
@@ -1554,7 +1522,11 @@
     },
     {
       "date": "2026-12-05",
-      "count": 2
+      "count": 5
+    },
+    {
+      "date": "2026-12-06",
+      "count": 12
     }
   ]
 }
