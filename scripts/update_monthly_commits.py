@@ -136,7 +136,7 @@ def render_svg(data: dict) -> str:
         label = round(scale_max * fraction)
         grid_lines.append(
             f'<line x1="{plot_left}" y1="{y:.1f}" x2="{plot_right}" '
-            f'y2="{y:.1f}" stroke="#252525" stroke-width="1"/>'
+            f'y2="{y:.1f}" stroke="#303030" stroke-width="1"/>'
             f'<text x="{plot_left - 12}" y="{y + 4:.1f}" text-anchor="end" '
             f'class="axis">{label:,}</text>'
         )
@@ -150,16 +150,9 @@ def render_svg(data: dict) -> str:
             bar_height = 2
         y = plot_bottom - bar_height
 
-        if count == 0:
-            fill = "#161b22"
-        elif item["label"] in peak_months:
-            fill = "#39d353"
-        elif count / scale_max >= 0.70:
-            fill = "#26a641"
-        elif count / scale_max >= 0.35:
-            fill = "#006d32"
-        else:
-            fill = "#0e4429"
+        # Keep the commit activity chart strictly monochrome.
+        # Empty months use charcoal; months with commits use white.
+        fill = "#292929" if count == 0 else "#FFFFFF"
 
         value_y = max(plot_top - 7, y - 9)
         bars.append(
@@ -191,7 +184,7 @@ def render_svg(data: dict) -> str:
       font: 34px "Instrument Serif", Georgia, "Times New Roman", serif;
     }}
     .muted {{
-      fill: #A0A0A0;
+      fill: #B8B8B8;
       font: 11px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
     }}
     .mono {{
@@ -199,34 +192,34 @@ def render_svg(data: dict) -> str:
       letter-spacing: .5px;
     }}
     .peak {{
-      fill: #7ee787;
+      fill: #FFFFFF;
       font: 11px "SFMono-Regular", Consolas, monospace;
       letter-spacing: .7px;
     }}
     .axis {{
-      fill: #777777;
+      fill: #888888;
       font: 9px "SFMono-Regular", Consolas, monospace;
     }}
     .value {{
-      fill: #D7D7D7;
+      fill: #FFFFFF;
       font: 10px "SFMono-Regular", Consolas, monospace;
     }}
     .month {{
-      fill: #A0A0A0;
+      fill: #B8B8B8;
       font: 10px "SFMono-Regular", Consolas, monospace;
       letter-spacing: .5px;
     }}
   </style>
-  <rect width="100%" height="100%" rx="16" fill="#050505"/>
+  <rect width="100%" height="100%" rx="16" fill="#000000"/>
   <rect x=".5" y=".5" width="{WIDTH - 1}" height="{HEIGHT - 1}" rx="16"
-    fill="none" stroke="#292929"/>
+    fill="none" stroke="#555555"/>
   <text x="42" y="55" class="title">Commit activity</text>
   <text x="43" y="78" class="muted mono">PUBLIC COMMITS · {data["year"]}</text>
   <text x="{WIDTH - 42}" y="49" text-anchor="end" class="peak">{escape(peak_title)}</text>
   <text x="{WIDTH - 42}" y="68" text-anchor="end" class="muted mono">{escape(peak_value)}</text>
   {''.join(grid_lines)}
   {''.join(bars)}
-  <line x1="42" y1="300" x2="{WIDTH - 42}" y2="300" stroke="#292929"/>
+  <line x1="42" y1="300" x2="{WIDTH - 42}" y2="300" stroke="#555555"/>
   <text x="42" y="319" class="muted mono">PUBLIC REPOSITORIES · UPDATED DAILY</text>
   <text x="{WIDTH - 42}" y="319" text-anchor="end" class="muted mono">AUTHOR: @{USERNAME.upper()}</text>
 </svg>'''
