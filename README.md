@@ -5,6 +5,10 @@
 </p>
 
 <p align="center">
+  <em>Learning in public. Building, understanding, and improving one project at a time.</em>
+</p>
+
+<p align="center">
   <a href="https://github.com/duartexz-dev">
     <img src="https://img.shields.io/badge/GitHub-duartexz--dev-000000?style=flat&logo=github&logoColor=white" alt="GitHub" />
   </a>
@@ -16,22 +20,37 @@
   </a>
 </p>
 
-I'm a Brazilian programming student and designer interested in software development, problem-solving, and building useful projects.
+I'm a Brazilian programming student and designer interested in software development, problem-solving, and creating useful things with code.
 
-I learn by writing code, documenting what I discover, and improving my projects through practice. My current focus is **Java and object-oriented programming**, while I continue exploring **JavaScript, APIs, and Python**.
+I learn by building projects, exploring how things work, and documenting what I discover. My main focus is **Java and object-oriented programming**, while I keep developing my skills in **JavaScript, web development, APIs, and Python**.
+
+---
 
 ## Featured projects
 
-| Project | About | Technologies |
-| --- | --- | --- |
-| [**BuildJava.ln**](https://github.com/duartexz-dev/BuildJava.ln) · [Live site](https://duartexz-dev.github.io/BuildJava.ln/) | A practical Java learning repository with original exercises and study guides. **13 of 20 exercises** are currently catalogued. | Java · Markdown · JavaScript · Node.js · GitHub Actions |
-| [**Avocrypto**](https://github.com/duartexz-dev/Avocrypto) · [Live demo](https://duartexz-dev.github.io/Avocrypto/) | A static cryptocurrency dashboard with CoinGecko market data, asset search, rankings, favorites, BRL/USD switching, and news. | HTML · CSS · JavaScript · CoinGecko API · GitHub Pages |
+### [BuildJava.ln](https://github.com/duartexz-dev/BuildJava.ln)
+[![Java](https://img.shields.io/badge/Java-learning-000000?style=flat-square&logo=openjdk&logoColor=F89820)](https://www.java.com/)
+[![Progress](https://img.shields.io/badge/Exercises-13%2F20-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/duartexz-dev/BuildJava.ln)
+
+A hands-on Java learning repository with original exercises and study guides. It documents my progress from programming fundamentals toward object-oriented programming and small applications.
+
+[**Explore the repository**](https://github.com/duartexz-dev/BuildJava.ln) · [**Open the website**](https://duartexz-dev.github.io/BuildJava.ln/)
+
+### [Avocrypto](https://github.com/duartexz-dev/Avocrypto)
+[![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=F7DF1E)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![API](https://img.shields.io/badge/CoinGecko_API-000000?style=flat-square&logo=coingecko&logoColor=7CB342)](https://www.coingecko.com/)
+
+A static cryptocurrency dashboard featuring market data, asset search, rankings, favorites, BRL/USD switching, and news from external sources.
+
+[**Explore the repository**](https://github.com/duartexz-dev/Avocrypto) · [**Open the live demo**](https://duartexz-dev.github.io/Avocrypto/)
+
+---
 
 ## Current focus
 
-- **Java:** object-oriented programming, classes, objects, collections, and application structure.
-- **JavaScript:** web fundamentals, asynchronous code, and working with APIs.
-- **Python:** strengthening programming fundamentals through small projects.
+- **Java:** classes, objects, object-oriented programming, collections, and application structure.
+- **JavaScript:** web fundamentals, asynchronous code, and API integration.
+- **Python:** strengthening programming fundamentals through small practical projects.
 
 ## Technologies & tools
 
@@ -52,6 +71,8 @@ I learn by writing code, documenting what I discover, and improving my projects 
 [![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/)
 [![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-000000?style=for-the-badge&logo=githubactions&logoColor=2088FF)](https://github.com/features/actions)
 [![VS Code](https://img.shields.io/badge/VS_Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=007ACC)](https://code.visualstudio.com/)
+
+---
 
 ## GitHub activity
 
