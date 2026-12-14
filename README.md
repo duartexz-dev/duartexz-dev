@@ -26,8 +26,16 @@ I share my content and programming journey on my YouTube channel [duarteeo-dev](
 
 #### GitHub Stats
 
+
 <p align="center">
-  <img src="./assets/contributions.svg" width="100%" alt="Arthur's GitHub contribution history, displayed in white on a black background" />
+  <img
+    src="https://github-stats-extended.vercel.app/api?username=duartexz-dev&show_icons=true&include_all_commits=true&bg_color=000000&title_color=ffffff&text_color=ffffff&icon_color=ffffff&border_color=000000"
+    width="49%"
+  />
+  <img
+    src="https://streak-stats.demolab.com?user=duartexz-dev&theme=dark&background=000000&border=000000&stroke=ffffff&ring=ffffff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffffff&sideLabels=ffffff&dates=ffffff"
+    width="49%"
+  />
 </p>
 
 <p align="center">
