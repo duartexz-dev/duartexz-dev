@@ -24,16 +24,9 @@
 
 I'm a Brazilian programming student and designer interested in software development, problem-solving, and understanding how technology works.
 
-I value consistent learning, clear code, and strong fundamentals. My current direction is software development, with a focus on Java and object-oriented programming while continuing to strengthen my knowledge of web development and Python.
+I value consistent learning, clear code, and strong fundamentals. I enjoy exploring ideas through practice, understanding how things work, and documenting what I learn.
 
 ---
-
-## Learning focus
-
-- **Java:** classes, objects, object-oriented programming, collections, and application structure.
-- **JavaScript:** web fundamentals, asynchronous code, and API integration.
-- **Python:** programming fundamentals and practical problem-solving.
-- **Web development:** HTML, CSS, and the foundations of modern web applications.
 
 ## Technologies & tools
 
