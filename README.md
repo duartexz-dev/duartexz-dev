@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <em>Learning in public. Building, understanding, and improving one project at a time.</em>
+  <em>Learning in public. Understanding the fundamentals. Improving every day.</em>
 </p>
 
 <p align="center">
@@ -20,37 +20,20 @@
   </a>
 </p>
 
-I'm a Brazilian programming student and designer interested in software development, problem-solving, and creating useful things with code.
+## About me
 
-I learn by building projects, exploring how things work, and documenting what I discover. My main focus is **Java and object-oriented programming**, while I keep developing my skills in **JavaScript, web development, APIs, and Python**.
+I'm a Brazilian programming student and designer interested in software development, problem-solving, and understanding how technology works.
 
----
-
-## Featured projects
-
-### [BuildJava.ln](https://github.com/duartexz-dev/BuildJava.ln)
-[![Java](https://img.shields.io/badge/Java-learning-000000?style=flat-square&logo=openjdk&logoColor=FFFFFF)](https://www.java.com/)
-[![Progress](https://img.shields.io/badge/Exercises-13%2F20-000000?style=flat-square&logo=github&logoColor=white)](https://github.com/duartexz-dev/BuildJava.ln)
-
-A hands-on Java learning repository with original exercises and study guides. It documents my progress from programming fundamentals toward object-oriented programming and small applications.
-
-[**Explore the repository**](https://github.com/duartexz-dev/BuildJava.ln) · [**Open the website**](https://duartexz-dev.github.io/BuildJava.ln/)
-
-### [Avocrypto](https://github.com/duartexz-dev/Avocrypto)
-[![JavaScript](https://img.shields.io/badge/JavaScript-000000?style=flat-square&logo=javascript&logoColor=FFFFFF)](https://developer.mozilla.org/docs/Web/JavaScript)
-[![API](https://img.shields.io/badge/CoinGecko_API-000000?style=flat-square&logo=coingecko&logoColor=FFFFFF)](https://www.coingecko.com/)
-
-A static cryptocurrency dashboard featuring market data, asset search, rankings, favorites, BRL/USD switching, and news from external sources.
-
-[**Explore the repository**](https://github.com/duartexz-dev/Avocrypto) · [**Open the live demo**](https://duartexz-dev.github.io/Avocrypto/)
+I value consistent learning, clear code, and strong fundamentals. My current direction is software development, with a focus on Java and object-oriented programming while continuing to strengthen my knowledge of web development and Python.
 
 ---
 
-## Current focus
+## Learning focus
 
 - **Java:** classes, objects, object-oriented programming, collections, and application structure.
 - **JavaScript:** web fundamentals, asynchronous code, and API integration.
-- **Python:** strengthening programming fundamentals through small practical projects.
+- **Python:** programming fundamentals and practical problem-solving.
+- **Web development:** HTML, CSS, and the foundations of modern web applications.
 
 ## Technologies & tools
 
@@ -70,7 +53,7 @@ A static cryptocurrency dashboard featuring market data, asset search, rankings,
 [![Git](https://img.shields.io/badge/Git-000000?style=for-the-badge&logo=git&logoColor=FFFFFF)](https://git-scm.com/)
 [![GitHub](https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=FFFFFF)](https://github.com/)
 [![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-000000?style=for-the-badge&logo=githubactions&logoColor=FFFFFF)](https://github.com/features/actions)
-[![VS Code](https://img.shields.io/badge/VS_Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF)](https://code.visualstudio.com/)
+[![VS_Code](https://img.shields.io/badge/VS_Code-000000?style=for-the-badge&logo=visualstudiocode&logoColor=FFFFFF)](https://code.visualstudio.com/)
 
 ---
 
