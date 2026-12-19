@@ -1,7 +1,7 @@
 <h1 align="center">Arthur Duarte</h1>
 
 <p align="center">
-  <strong>Programming Student · Designer · Aspiring Software Engineer</strong>
+  <strong>Programming Student · Designer · Software Engineer</strong>
 </p>
 
 <p align="center">
